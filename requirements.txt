@@ -1,0 +1,5 @@
+g2p-en
+keyboard
+pygetwindow
+pyautogui
+pywin32
